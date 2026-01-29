@@ -1,0 +1,118 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Modern desk setup with multiple monitors",
+      "imageUrl": "https://images.unsplash.com/photo-1561754825-6f9d7b82322d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXNrJTIwc2V0dXB8ZW58MHx8fHwxNzY2OTQ2ODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk setup"
+    },
+    {
+      "id": "hero-2",
+      "description": "Close-up of a high-end gaming laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1600861195091-690c92f1d2cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnYW1pbmclMjBsYXB0b3B8ZW58MHx8fHwxNzY2OTY5MDgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming laptop"
+    },
+    {
+      "id": "hero-3",
+      "description": "Collection of various smart home devices",
+      "imageUrl": "https://images.unsplash.com/photo-1666401565408-9b6b0741f0d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21hcnQlMjBob21lfGVufDB8fHx8MTc2NjkxMjA3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart home"
+    },
+    {
+      "id": "special-offer-1",
+      "description": "Air conditioner product shot",
+      "imageUrl": "https://images.unsplash.com/photo-1665826254141-bfa10685e002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhaXIlMjBjb25kaXRpb25lcnxlbnwwfHx8fDE3NjcwMDMzMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air conditioner"
+    },
+    {
+      "id": "special-offer-2",
+      "description": "Air conditioner in a room",
+      "imageUrl": "https://images.unsplash.com/photo-1716703432136-eb99e503a16c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhaXIlMjBjb25kaXRpb25lciUyMHJvb218ZW58MHx8fHwxNzY3MDM2MjM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air conditioner room"
+    },
+    {
+      "id": "special-offer-3",
+      "description": "Air conditioner features",
+      "imageUrl": "https://images.unsplash.com/photo-1655708021078-f5050752f7fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhaXIlMjBjb25kaXRpb25lciUyMGZlYXR1cmVzfGVufDB8fHx8MTc2NzAzNjIzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air conditioner features"
+    },
+    {
+      "id": "special-offer-4",
+      "description": "Air conditioner remote",
+      "imageUrl": "https://images.unsplash.com/photo-1594072886840-49b066a199d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhaXIlMjBjb25kaXRpb25lciUyMHJlbW90ZXxlbnwwfHx8fDE3NjcwMzYyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air conditioner remote"
+    },
+    {
+      "id": "special-offer-5",
+      "description": "Air conditioner lifestyle",
+      "imageUrl": "https://images.unsplash.com/photo-1709432767122-d3cb5326911a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhaXIlMjBjb25kaXRpb25lciUyMGxpZmVzdHlsZXxlbnwwfHx8fDE3NjcwMzYyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "air conditioner lifestyle"
+    },
+    {
+      "id": "review-1",
+      "description": "Reviewer photo",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb258ZW58MHx8fHwxNzY2OTk0MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person"
+    },
+    {
+      "id": "review-2",
+      "description": "Reviewer photo",
+      "imageUrl": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb258ZW58MHx8fHwxNzY2OTk0MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person"
+    },
+    {
+      "id": "review-3",
+      "description": "Reviewer photo",
+      "imageUrl": "https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb258ZW58MHx8fHwxNzY2OTk0MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person"
+    },
+    {
+      "id": "review-4",
+      "description": "Reviewer photo",
+      "imageUrl": "https://images.unsplash.com/photo-1552058544-f2b08422138a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb258ZW58MHx8fHwxNzY2OTk0MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person"
+    },
+    {
+      "id": "review-5",
+      "description": "Reviewer photo",
+      "imageUrl": "https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb258ZW58MHx8fHwxNzY2OTk0MDgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person"
+    },
+    {
+      "id": "review-product-1",
+      "description": "Product in use by reviewer",
+      "imageUrl": "https://images.unsplash.com/photo-1583947582712-e880d61c71d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMHVzZXxlbnwwfHx8fDE3NjY5OTU4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product use"
+    },
+    {
+      "id": "review-product-2",
+      "description": "Product in use by reviewer",
+      "imageUrl": "https://images.unsplash.com/photo-1583947582712-e880d61c71d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMHVzZXxlbnwwfHx8fDE3NjY5OTU4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product use"
+    },
+    {
+      "id": "review-product-3",
+      "description": "Product in use by reviewer",
+      "imageUrl": "https://images.unsplash.com/photo-1701252835467-8da45ad76f33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9kdWN0JTIwdXNlfGVufDB8fHx8MTc2Njk5NTgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product use"
+    },
+    {
+      "id": "review-product-4",
+      "description": "Product in use by reviewer",
+      "imageUrl": "https://images.unsplash.com/photo-1608571702419-f1267e9a18fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9kdWN0JTIwdXNlfGVufDB8fHx8MTc2Njk5NTgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product use"
+    },
+    {
+      "id": "review-product-5",
+      "description": "Product in use by reviewer",
+      "imageUrl": "https://images.unsplash.com/photo-1619684743280-af5941f82eb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9kdWN0JTIwdXNlfGVufDB8fHx8MTc2Njk5NTgwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product use"
+    },
+    {
+      "id": "eletroprime-logo",
+      "description": "EletroPrime Store Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1545231027-637d2f6210f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2dvfGVufDB8fHx8MTc2NzAwMTY0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo"
+    }
+  ]
+}

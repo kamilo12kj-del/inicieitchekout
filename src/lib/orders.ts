@@ -1,0 +1,68 @@
+import type { Order } from './types';
+
+export const mockOrders: Order[] = [
+  {
+    id: 'ORD-001',
+    customerName: 'John Doe',
+    orderDate: '2024-07-20',
+    status: 'Delivered',
+    total: 1149.49,
+    itemCount: 2,
+  },
+  {
+    id: 'ORD-002',
+    customerName: 'Jane Smith',
+    orderDate: '2024-07-21',
+    status: 'Shipped',
+    total: 249.00,
+    itemCount: 1,
+  },
+  {
+    id: 'ORD-003',
+    customerName: 'Mike Johnson',
+    orderDate: '2024-07-22',
+    status: 'Pending',
+    total: 1799.00,
+    itemCount: 1,
+  },
+  {
+    id: 'ORD-004',
+    customerName: 'Emily Davis',
+    orderDate: '2024-07-22',
+    status: 'Pending',
+    total: 450.00,
+    itemCount: 1,
+  },
+  {
+    id: 'ORD-005',
+    customerName: 'Chris Brown',
+    orderDate: '2024-07-18',
+    status: 'Cancelled',
+    total: 799.00,
+    itemCount: 1,
+  },
+  {
+    id: 'ORD-006',
+    customerName: 'Sarah Wilson',
+    orderDate: '2024-07-21',
+    status: 'Shipped',
+    total: 149.50,
+    itemCount: 1,
+  },
+  {
+    id: 'ORD-007',
+    customerName: 'David Martinez',
+    orderDate: '2024-07-23',
+    status: 'Pending',
+    total: 399.00,
+    itemCount: 1,
+  },
+  {
+    id: 'ORD-008',
+    customerName: 'Jessica Garcia',
+    orderDate: '2024-07-19',
+    status: 'Delivered',
+    total: 1200.00,
+    itemCount: 1,
+  },
+];
